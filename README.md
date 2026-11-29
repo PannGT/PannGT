@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Web & FiveM Developer | 3D Asset Creator | Game & Web Hosting Specialist</b><br>
-  📍 Bandung, Indonesia &nbsp;•&nbsp; 📧 <a href="mailto:admin@zixtupedia.xyz">admin@zixtupedia.xyz</a>
+  📍 Bandung, Indonesia &nbsp;•&nbsp; 📧 <a href="mailto:admin@zixtupedia.xyz">admin@zixtumart.xyz</a>
 </p>
 
 ## 📌 About Me
@@ -49,5 +49,5 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="mailto:admin@zixtupedia.xyz" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="38" height="38" /></a>
+  <a href="mailto:admin@zixtumart.xyz" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="38" height="38" /></a>
 </p>
